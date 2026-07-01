@@ -68,7 +68,7 @@ def main():
             }
 
 
-        #
+        # asking for add more item
         while True:
             add_more = input("Add more? (y/n): ").lower()
             if add_more in ["y", "n", "yes", "no"]:
